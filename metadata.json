@@ -1,0 +1,6 @@
+{
+  "name": "Sky Vault",
+  "description": "Unified cloud storage management, lossless backup, recovery centre, and Sky Vault Intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

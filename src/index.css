@@ -1,0 +1,262 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant aura (&:where(.aura, .aura *));
+
+/* ==========================================================================
+   SKY VAULT — EMERALD DESIGN SYSTEM
+   - Light Mode: Emerald Bloom (:root)
+   - Dark Mode: Emerald Noir (.dark)
+   - System Default: Emerald Aura (.aura)
+   ========================================================================== */
+
+:root {
+  /* Emerald Bloom (Light Mode) */
+  --sv-bg: #F8FAF7;
+  --sv-surface: #E8F0E9;
+  --sv-surface-elevated: #FFFFFF;
+  --sv-surface-muted: #DCE8DE;
+  --sv-input-bg: #F8FAF7;
+  --sv-text: #1F2933;
+  --sv-text-secondary: #64756B;
+  --sv-heading: #14532D;
+  --sv-border: #D5E2D8;
+
+  /* Primary Navigation */
+  --sv-nav-bg: #E8F0E9;
+  --sv-nav-text: #1F2933;
+  --sv-nav-text-muted: #64756B;
+  --sv-nav-border: #D5E2D8;
+  --sv-nav-hover: #DCE8DE;
+
+  --sv-accent: #059669;
+  --sv-accent-hover: #047857;
+  --sv-accent-text: #FFFFFF;
+  --sv-accent-link: #14532D;
+
+  --sv-highlight: #D1FAE5;
+  --sv-highlight-text: #14532D;
+  --sv-selected-bg: rgba(209, 250, 229, 0.58);
+
+  /* Semantic Status Tokens */
+  --sv-success: #14532D;
+  --sv-success-fill: #059669;
+  --sv-success-bg: #D1FAE5;
+  --sv-warning: #B45309;
+  --sv-warning-fill: #D97706;
+  --sv-warning-bg: #FEF3C7;
+  --sv-error: #B91C1C;
+  --sv-error-fill: #DC2626;
+  --sv-error-bg: #FEE2E2;
+
+  /* Controlled Elevation & Selective Gradients */
+  --sv-card-shadow: 0 1px 2px rgba(20, 83, 45, 0.05), 0 4px 12px -4px rgba(20, 83, 45, 0.04);
+  --sv-accent-glow: 0 2px 10px -2px rgba(5, 150, 105, 0.28);
+  --sv-hero-gradient: linear-gradient(145deg, #FFFFFF 0%, #E8F0E9 62%, #DCF3E6 100%);
+  --sv-ambient-glow: radial-gradient(circle at 50% 30%, rgba(5, 150, 105, 0.09) 0%, rgba(248, 250, 247, 0) 65%);
+  --sv-backdrop: rgba(20, 83, 45, 0.35);
+
+  /* Typography */
+  --sv-font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --sv-font-sans: "DM Sans", system-ui, sans-serif;
+  --sv-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.dark {
+  /* Emerald Noir (Dark Mode) */
+  --sv-bg: #071C17;
+  --sv-surface: #142B25;
+  --sv-surface-elevated: #142B25;
+  --sv-surface-muted: #0E231D;
+  --sv-input-bg: #071C17;
+  --sv-text: #F5F5F0;
+  --sv-text-secondary: #A7B8AE;
+  --sv-heading: #F5F5F0;
+  --sv-border: #294238;
+
+  /* Primary Navigation */
+  --sv-nav-bg: #142B25;
+  --sv-nav-text: #F5F5F0;
+  --sv-nav-text-muted: #A7B8AE;
+  --sv-nav-border: #294238;
+  --sv-nav-hover: #0E231D;
+
+  --sv-accent: #10B981;
+  --sv-accent-hover: #0EA572;
+  --sv-accent-text: #071C17;
+  --sv-accent-link: #10B981;
+
+  --sv-highlight: #D9F99D;
+  --sv-highlight-text: #071C17;
+  --sv-selected-bg: rgba(16, 185, 129, 0.14);
+
+  /* Semantic Status Tokens */
+  --sv-success: #10B981;
+  --sv-success-fill: #10B981;
+  --sv-success-bg: rgba(16, 185, 129, 0.14);
+  --sv-warning: #F59E0B;
+  --sv-warning-fill: #F59E0B;
+  --sv-warning-bg: rgba(245, 158, 11, 0.14);
+  --sv-error: #F87171;
+  --sv-error-fill: #DC2626;
+  --sv-error-bg: rgba(239, 68, 68, 0.14);
+
+  /* Controlled Elevation & Selective Gradients */
+  --sv-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.32), 0 8px 24px -12px rgba(0, 0, 0, 0.45);
+  --sv-accent-glow: 0 0 0 1px rgba(16, 185, 129, 0.25), 0 8px 24px -8px rgba(16, 185, 129, 0.32);
+  --sv-hero-gradient: linear-gradient(145deg, #142B25 0%, #0F2620 65%, #16382E 100%);
+  --sv-ambient-glow: radial-gradient(circle at 50% 30%, rgba(16, 185, 129, 0.14) 0%, rgba(7, 28, 23, 0) 65%);
+  --sv-backdrop: rgba(3, 14, 11, 0.72);
+}
+
+.aura {
+  /* Emerald Aura (System Default — Independent Third Theme) */
+  --sv-bg: #E5E9DC;
+  --sv-surface: #B7C9AE;
+  --sv-surface-elevated: #EDF0E6;
+  --sv-surface-muted: #A6BA9C;
+  --sv-input-bg: #F3F5EE;
+  --sv-text: #263B37;
+  --sv-text-secondary: #344D48;
+  --sv-heading: #123C38;
+  --sv-border: #99AD90;
+
+  /* Primary Navigation (Deep Jade) */
+  --sv-nav-bg: #123C38;
+  --sv-nav-text: #FFFFFF;
+  --sv-nav-text-muted: #D5C59B;
+  --sv-nav-border: #21534E;
+  --sv-nav-hover: #1A4E49;
+
+  --sv-accent: #2C7770;
+  --sv-accent-hover: #23615B;
+  --sv-accent-text: #FFFFFF;
+  --sv-accent-link: #123C38;
+
+  --sv-highlight: #D5C59B;
+  --sv-highlight-text: #123C38;
+  --sv-selected-bg: rgba(213, 197, 155, 0.48);
+
+  /* Semantic Status Tokens */
+  --sv-success: #123C38;
+  --sv-success-fill: #2C7770;
+  --sv-success-bg: #DCE6D5;
+  --sv-warning: #6B470B;
+  --sv-warning-fill: #B47B2B;
+  --sv-warning-bg: #EDE2C4;
+  --sv-error: #991B1B;
+  --sv-error-fill: #B91C1C;
+  --sv-error-bg: #F5DFDF;
+
+  /* Controlled Elevation & Calm Botanical Surface Depth */
+  --sv-card-shadow: 0 1px 2px rgba(18, 60, 56, 0.07), 0 4px 12px -4px rgba(18, 60, 56, 0.05);
+  --sv-accent-glow: 0 2px 10px -2px rgba(44, 119, 112, 0.25);
+  --sv-hero-gradient: linear-gradient(145deg, #F3F5EE 0%, #E5E9DC 60%, #D5DFCB 100%);
+  --sv-ambient-glow: radial-gradient(circle at 50% 30%, rgba(44, 119, 112, 0.09) 0%, rgba(229, 233, 220, 0) 65%);
+  --sv-backdrop: rgba(18, 60, 56, 0.42);
+}
+
+@layer base {
+  html {
+    background-color: var(--sv-bg);
+    color: var(--sv-text);
+    font-family: var(--sv-font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1), color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  body {
+    background-color: var(--sv-bg);
+    color: var(--sv-text);
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--sv-font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--sv-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--sv-accent);
+    outline-offset: 2px;
+  }
+}
+
+.sv-card {
+  background-color: var(--sv-surface);
+  border: 1px solid var(--sv-border);
+  box-shadow: var(--sv-card-shadow);
+  transition: background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.sv-hero-card {
+  background-image: var(--sv-hero-gradient);
+  border: 1px solid var(--sv-border);
+  box-shadow: var(--sv-card-shadow);
+  transition: background 220ms ease, border-color 220ms ease;
+}
+
+.sv-primary-btn {
+  background-color: var(--sv-accent);
+  color: var(--sv-accent-text);
+  box-shadow: var(--sv-accent-glow);
+  transition: background-color 150ms ease, transform 150ms ease, opacity 150ms ease;
+}
+
+.sv-primary-btn:hover:not(:disabled) {
+  background-color: var(--sv-accent-hover);
+}
+
+/* Faint metallic glint gliding slowly over logo surface */
+@keyframes sv-glint-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  62% {
+    transform: translateX(160%) skewX(-22deg);
+    opacity: 0.9;
+  }
+  70%, 100% {
+    transform: translateX(160%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.sv-glint-bar {
+  position: absolute;
+  inset: -15% -40%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.03) 30%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0.03) 70%,
+    transparent 100%
+  );
+  animation: sv-glint-sweep 5.2s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .sv-glint-bar {
+    display: none;
+  }
+}

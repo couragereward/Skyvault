@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sky Vault — Unified Cloud Storage, Lossless Backup & Recovery</title>
+    <meta
+      name="description"
+      content="Manage connected cloud accounts, lossless checksum-verified backups, storage drawers, recovery, and Sky Vault Intelligence from one secure interface."
+    />
+    <meta property="og:title" content="Sky Vault — Unified Cloud Storage, Lossless Backup & Recovery" />
+    <meta
+      property="og:description"
+      content="Manage connected cloud accounts, lossless checksum-verified backups, storage drawers, recovery, and Sky Vault Intelligence from one secure interface."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#E5E9DC" />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('skyvault.theme');
+          if (pref !== 'light' && pref !== 'dark' && pref !== 'system') {
+            pref = 'system';
+          }
+          var root = document.documentElement;
+          root.classList.remove('dark', 'aura');
+          if (pref === 'dark') {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+            root.style.backgroundColor = '#071C17';
+          } else if (pref === 'system') {
+            root.classList.add('aura');
+            root.style.colorScheme = 'light';
+            root.style.backgroundColor = '#E5E9DC';
+          } else {
+            root.style.colorScheme = 'light';
+            root.style.backgroundColor = '#F8FAF7';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
